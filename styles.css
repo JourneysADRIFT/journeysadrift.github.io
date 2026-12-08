@@ -382,8 +382,9 @@ header.site-header h1 {
 .win-panel {
     border: 2px solid var(--vga-cyan);
     background-color: #00002c;
-    margin-bottom: 16px;
+    margin-bottom: 18px;
     color: var(--vga-white);
+    box-shadow: 5px 5px 0 rgba(0, 0, 0, 0.75);
 }
 
 .win-panel.panel-blue {
@@ -453,7 +454,13 @@ header.site-header h1 {
 }
 
 .win-body {
-    padding: 12px 14px;
+    padding: 14px 16px;
+    line-height: 1.6;
+}
+
+.win-body > p,
+.win-body .retro-list {
+    max-width: 82ch;
 }
 
 .win-body p:first-child {
@@ -464,17 +471,77 @@ header.site-header h1 {
     margin-bottom: 0;
 }
 
-/* Console / HolyC block */
-.console-text {
-    font-family: "Courier New", Courier, monospace;
-    color: var(--vga-bright-cyan);
-    font-size: 14px;
-    line-height: 1.45;
+/* Code editor window (home page HolyC listing) */
+.code-window {
+    background-color: #00006e;
 }
 
-.console-text .kw { color: var(--vga-pure-yellow); font-weight: bold; }
-.console-text .str { color: var(--vga-bright-green); }
-.console-text .cmt { color: var(--vga-gray); }
+.code-block {
+    counter-reset: line;
+    margin: 0;
+    padding: 12px 0;
+    overflow-x: auto;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--vga-white);
+    background-image: linear-gradient(
+        to right,
+        #000050 0,
+        #000050 3.4em,
+        var(--vga-bright-blue) 3.4em,
+        var(--vga-bright-blue) calc(3.4em + 1px),
+        transparent calc(3.4em + 1px)
+    );
+}
+
+.code-block code {
+    font: inherit;
+}
+
+.code-block .line {
+    display: block;
+    padding: 0 16px 0 4.4em;
+    position: relative;
+    min-height: 1.6em;
+}
+
+.code-block .line::before {
+    counter-increment: line;
+    content: counter(line);
+    position: absolute;
+    left: 0;
+    width: 2.6em;
+    text-align: right;
+    color: var(--vga-bright-blue);
+    user-select: none;
+}
+
+.code-block .line:hover {
+    background-color: rgba(85, 85, 255, 0.18);
+}
+
+.code-block .kw { color: var(--vga-bright-magenta); font-weight: bold; }
+.code-block .typ { color: var(--vga-pure-yellow); font-weight: bold; }
+.code-block .fn { color: var(--vga-bright-cyan); }
+.code-block .str { color: var(--vga-bright-green); }
+.code-block .cmt { color: var(--vga-gray); font-style: italic; }
+
+.code-status {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 18px;
+    padding: 3px 10px;
+    background-color: var(--vga-cyan);
+    color: var(--vga-black);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.6px;
+}
+
+.code-status-ok {
+    margin-left: auto;
+}
 
 .cursor-blink {
     display: inline-block;
@@ -613,7 +680,7 @@ header.site-header h1 {
 .portal-card-desc {
     color: var(--vga-gray);
     font-size: 12px;
-    line-height: 1.35;
+    line-height: 1.45;
 }
 
 .sector-grid {
@@ -648,6 +715,7 @@ header.site-header h1 {
 .sector-desc {
     color: var(--vga-gray);
     font-size: 12px;
+    line-height: 1.45;
 }
 
 /* Filter bar & Credits sections */
@@ -880,12 +948,27 @@ header.site-header h1 {
 /* Manifesto & Spec Lists */
 .retro-list {
     margin: 6px 0;
-    padding-left: 20px;
+    padding-left: 0;
+    list-style: none;
 }
 
 .retro-list li {
-    margin-bottom: 6px;
+    position: relative;
+    margin-bottom: 9px;
+    padding-left: 1.6em;
     color: var(--vga-white);
+}
+
+.retro-list li:last-child {
+    margin-bottom: 0;
+}
+
+.retro-list li::before {
+    content: "\00BB";
+    position: absolute;
+    left: 0.3em;
+    color: var(--vga-bright-cyan);
+    font-weight: bold;
 }
 
 .retro-list strong {
@@ -895,9 +978,18 @@ header.site-header h1 {
 .callout-box {
     background-color: var(--vga-black);
     border: 1px dashed var(--vga-pure-yellow);
-    padding: 10px 12px;
+    border-left: 4px solid var(--vga-pure-yellow);
+    padding: 12px 14px;
     color: var(--vga-white);
-    margin: 10px 0;
+    margin: 12px 0;
+}
+
+.callout-box p {
+    margin: 0 0 8px;
+}
+
+.callout-box p:last-child {
+    margin-bottom: 0;
 }
 
 /* Wallpaper Gallery & Modal */
@@ -993,6 +1085,83 @@ header.site-header h1 {
 }
 
 /* Utilities */
+.text-green { color: var(--vga-bright-green); }
+.text-cyan { color: var(--vga-bright-cyan); }
+.text-magenta { color: var(--vga-bright-magenta); }
+
+.box-status {
+    margin-top: 8px;
+}
+
+.lead {
+    margin: 0 0 12px;
+}
+
+.prompt-line {
+    color: var(--vga-bright-green);
+}
+
+.btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 12px 0 0;
+}
+
+.btn-row .dos-btn {
+    margin: 0;
+}
+
+.win-bar .dos-btn {
+    margin: 0;
+}
+
+.lb-counter {
+    color: var(--vga-pure-yellow);
+    font-weight: bold;
+}
+
+.oracle-screen-compact {
+    min-height: 68px;
+    margin-bottom: 10px;
+}
+
+.filter-tabs-spaced {
+    margin-bottom: 12px;
+}
+
+.link-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 8px;
+}
+
+.link-stack .dos-btn {
+    margin: 0;
+}
+
+.dos-btn-discord {
+    background-color: var(--vga-bright-blue);
+    color: var(--vga-black);
+}
+
+.dos-btn-youtube {
+    background-color: var(--vga-red);
+    color: var(--vga-white);
+}
+
+.sidebar a.dos-btn-discord { color: var(--vga-black); }
+.sidebar a.dos-btn-youtube { color: var(--vga-white); }
+
+.sidebar a.dos-btn-discord:hover,
+.sidebar a.dos-btn-youtube:hover,
+.sidebar a.dos-btn-discord:focus-visible,
+.sidebar a.dos-btn-youtube:focus-visible {
+    background-color: var(--vga-pure-yellow);
+    color: var(--vga-black);
+}
+
 .skip-link {
     position: absolute;
     left: 8px;
