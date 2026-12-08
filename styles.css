@@ -1105,10 +1105,28 @@ footer.site-footer p {
         flex-direction: column;
         margin: 8px;
     }
+    /* Phones: menu first, page content next, sidebar extras (support, emblem, status) last */
     .sidebar {
-        width: 100%;
-        border-right: none;
+        display: contents;
+    }
+    .sidebar > nav {
+        order: 0;
+        margin: 10px 10px 0;
+    }
+    .main-content {
+        order: 1;
+    }
+    .sidebar > :not(nav) {
+        order: 2;
+        margin: 0 14px 14px;
+    }
+    .sidebar > :not(nav):first-of-type,
+    .sidebar > nav + * {
+        margin-top: 0;
+    }
+    .main-content {
         border-bottom: 4px groove var(--vga-white);
+        margin-bottom: 14px;
     }
     .sidebar ul {
         display: grid;
