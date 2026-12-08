@@ -10,6 +10,10 @@
   url: worlds.html
   label: WORLDS
   short: WORLDS
+- id: videos
+  url: videos.html
+  label: VIDEOS
+  short: VIDEOS
 - id: manifesto
   url: manifesto.html
   label: GUIDE
