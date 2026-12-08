@@ -1,0 +1,255 @@
+# Worlds on the WORLDS page. Data read from VRChat on 2026-12-08.
+# made = upload date, pub = VRChat publication date (blank if never published).
+- key: main
+  title: "ADRIFT"
+  path: "C:\\WORLDS\\ADRIFT.DIR"
+  sprite: gate
+  color: yellow
+  panel: "panel-yellow"
+  worlds:
+    - id: wrld_ed680cd3-afdd-4130-a1f0-bdff869d5365
+      name: "ADRIFT 3"
+      note: "BACKUP OF LIVE"
+      made: "2022-01-09"
+      sprite: floppy
+    - id: wrld_31a96742-b161-4f76-96c5-5105b64ff0f7
+      name: "ADRIFT"
+      note: "CURRENT LIVE"
+      made: "2019-12-30"
+      pub: "2026-04-13"
+      sprite: gate
+    - id: wrld_f250e009-d39c-44d8-b53c-49a1f107fd28
+      name: "ADRIFT 3.5"
+      note: "JOURNEYS ADRIFT"
+      made: "2021-11-15"
+      pub: "2025-01-28"
+    - id: wrld_96ed3fdc-2ebb-41f1-9b85-a13228dc4d24
+      name: "MIDDLE ADRIFT"
+      note: "ADRIFT 2"
+      made: "2020-06-03"
+    - id: wrld_ec1224ee-f2ac-4369-b0f8-253bde36d922
+      name: "MIDDLE ADRIFT"
+      note: "NEAR FINAL"
+      made: "2020-05-01"
+    - id: wrld_2b660155-2fc5-4351-833e-f7e7ef1ac472
+      name: "MIDDLE ADRIFT"
+      note: "HALFWAY"
+      made: "2020-05-01"
+    - id: wrld_14f1d5ef-cafd-49c0-8baf-89603c6dc8dc
+      name: "MIDDLE ADRIFT"
+      note: "OLD"
+      made: "2020-04-04"
+    - id: wrld_a8c7592e-c49f-45a5-9059-eaec126086c0
+      name: "MIDDLE ADRIFT"
+      note: "EARLY"
+      made: "2020-04-03"
+    - id: wrld_59d371cb-b898-49c8-901f-c8397d11c8fa
+      name: "ADRIFT ONE"
+      note: "FIRST ADRIFT"
+      made: "2020-03-13"
+- key: other
+  title: "OTHER WORLDS"
+  path: "C:\\WORLDS\\OTHER.DIR"
+  sprite: planet
+  color: magenta
+  panel: "panel-magenta"
+  worlds:
+    - id: wrld_167a4f89-db21-4426-97b3-17aa1e19a404
+      name: "SINGULARITY"
+      note: "HOME WORLD"
+      made: "2021-03-29"
+      pub: "2025-01-01"
+      public: true
+      sprite: gate
+    - id: wrld_3da280b4-6f2b-4005-b8a1-c52b45bf1a19
+      name: "SAMSARA"
+      made: "2024-03-16"
+      pub: "2024-12-08"
+    - id: wrld_fdf7c4f0-a6bf-4531-b801-7444ca946f8a
+      name: "11FOOT8 BRIDGE"
+      note: "3D SCAN"
+      made: "2021-11-26"
+      pub: "2025-02-23"
+      sprite: picture
+    - id: wrld_94bddf8f-0f0c-42db-b167-427c196588fc
+      name: "SKY POOL"
+      note: "SWIMMING"
+      made: "2020-08-17"
+      pub: "2020-09-08"
+      sprite: island
+    - id: wrld_e3aa7c6a-dc4d-46c5-b551-200a844ce9a9
+      name: "MICROCOSM"
+      note: "NO FLOOR"
+      made: "2020-08-13"
+    - id: wrld_867ed35c-6517-4872-b3fd-244269173fd8
+      name: "NOSTALGIA"
+      note: "FIRST WORLD, REMADE"
+      made: "2020-06-12"
+      pub: "2020-09-26"
+    - id: wrld_2ce15343-33e8-4958-8b4f-6073b8672dc7
+      name: "ALONE"
+      note: "SOLO MOOD WORLD"
+      made: "2020-04-16"
+    - id: wrld_6c647f6a-4880-4eaa-8fe1-4a64af9e8901
+      name: "MERC'S WIP"
+      note: "SOME DUMB SHIT"
+      made: "2020-01-14"
+    - id: wrld_19b11382-e0fc-4843-b639-78c86c9138c4
+      name: "STATION"
+      made: "2020-01-11"
+    - id: wrld_e23d496b-788d-4222-a4ff-9f9e2c938528
+      name: "STARGATE COMMAND"
+      note: "OLDEST WORLD"
+      made: "2019-07-30"
+      pub: "2019-08-23"
+      sprite: gate
+- key: seasonal
+  title: "EVENTS"
+  path: "C:\\WORLDS\\EVENTS.DIR"
+  sprite: star
+  color: green
+  panel: "panel-green"
+  worlds:
+    - id: wrld_8e57d8a8-00ec-4213-a7c0-c0428fb676f2
+      name: "CHRISTMAS ADRIFT"
+      note: "2020"
+      made: "2020-12-16"
+      sprite: star
+    - id: wrld_4bc6fce0-44c4-44f0-b61c-6f7b7502a735
+      name: "HALLOWEEN ADRIFT"
+      note: "2020"
+      made: "2020-10-18"
+      sprite: eye
+    - id: wrld_8625084e-aa4c-4ae6-aab3-69d17921323c
+      name: "PRIVATE PARTY ADRIFT"
+      note: "GIANT MOVIE SCREEN"
+      made: "2020-10-07"
+      sprite: note
+- key: rebuild
+  title: "TEST WORLDS: REBUILD"
+  path: "C:\\WORLDS\\TESTS\\REBUILD.DIR"
+  sprite: monitor
+  color: cyan
+  panel: "panel-blue"
+  worlds:
+    - id: wrld_8e214f0e-811b-4149-a8fd-54360c59da23
+      name: "QUEST TEST"
+      made: "2026-04-29"
+    - id: wrld_46d75243-7910-4bac-b356-0f2950bca884
+      name: "BOWLING TEST"
+      made: "2026-02-04"
+    - id: wrld_0517d2e1-352a-407e-be18-f5fd5c68a999
+      name: "REBUILT TEST 2"
+      made: "2025-12-25"
+    - id: wrld_6adc1361-1257-43c5-a4f5-c4d18caf35bd
+      name: "REBUILDING ADRIFT"
+      note: "TEST AGAIN"
+      made: "2025-11-04"
+      pub: "2025-12-01"
+    - id: wrld_904e8c02-2ee3-48ad-876a-f331d6175db5
+      name: "72225"
+      note: "REBUILD TEST"
+      made: "2025-07-22"
+    - id: wrld_27395516-c5c0-4ef7-95a6-a561127961b5
+      name: "LIVING ADRIFT TEST"
+      made: "2025-04-22"
+      pub: "2025-07-05"
+    - id: wrld_b0355d70-369c-44ce-8405-b809e19e57d1
+      name: "VIPER TEST WORLD"
+      note: "CURRENT VIPERS"
+      made: "2025-01-11"
+    - id: wrld_2f3b401d-f694-4c91-9732-f39ca1c15d68
+      name: "SAMSARA TEST"
+      made: "2024-02-22"
+      pub: "2024-03-03"
+- key: a3
+  title: "TEST WORLDS: ADRIFT 3"
+  path: "C:\\WORLDS\\TESTS\\ADRIFT3.DIR"
+  sprite: floppy
+  color: gray
+  panel: ""
+  worlds:
+    - id: wrld_cd8178fe-9716-4168-849a-8d784d05e49c
+      name: "ADRIFT 4"
+      note: "TEST AGAIN?"
+      made: "2021-10-05"
+    - id: wrld_b9c0bc2c-fa14-4db1-b940-2c27d8f9d564
+      name: "TEST1024"
+      made: "2021-09-28"
+    - id: wrld_ea018c3c-b21c-4c9b-9e9f-5db083e10854
+      name: "SHTEST"
+      made: "2021-09-20"
+    - id: wrld_3e36ca17-94bd-450c-aacd-7cfe5dbfc114
+      name: "SEAS"
+      made: "2021-09-16"
+    - id: wrld_51dafac2-232a-4940-9a1a-5e6ea0a20ae8
+      name: "654654"
+      made: "2021-09-10"
+    - id: wrld_4bbb9db8-1e07-4285-8779-f7f5d97160f9
+      name: "DARKJ"
+      made: "2021-09-06"
+    - id: wrld_83e7ff30-ddb7-4f39-b823-a0f2d88bad53
+      name: "TEST321"
+      made: "2021-08-17"
+    - id: wrld_a9b72203-6003-4cc7-9952-3001e24d79e5
+      name: "ADRIFT"
+      note: "TEST"
+      made: "2021-08-15"
+    - id: wrld_0109fc00-50ee-4de6-b543-ed3190a4229c
+      name: "TESAT"
+      made: "2021-08-01"
+    - id: wrld_ef44f3ed-a556-4a65-957d-0f2d35fd982a
+      name: "TESTVIPER1"
+      note: "VIPERS"
+      made: "2021-07-20"
+    - id: wrld_031be6ba-a742-48e8-b637-0cc2928779d5
+      name: "TEST"
+      note: "UNKNOWN"
+      made: "2021-07-15"
+    - id: wrld_701ad88e-eafb-4b8f-8f0c-76f7093ce8a3
+      name: "AUDIOLINK ADRIFT"
+      note: "AUDIOLINK TEST"
+      made: "2021-04-03"
+    - id: wrld_92adbcab-149d-4404-9a2c-b8df69cd2b55
+      name: "TESTESTEST"
+      note: "SINGULARITY TEST"
+      made: "2021-04-01"
+    - id: wrld_2f92eb77-da67-4336-9c1b-8abfadd51d34
+      name: "SKY TEST"
+      note: "SKYBOX, NICE TO VISIT"
+      made: "2021-02-08"
+      star: true
+    - id: wrld_c0b52d33-1f99-4473-a074-776e603af9a3
+      name: "AD10TEST"
+      made: "2021-01-30"
+    - id: wrld_85c76c51-34c4-434d-ac30-e717dad49d3b
+      name: "PTESTOWO"
+      made: "2021-01-15"
+    - id: wrld_f000baa4-858d-4b1d-ba4b-f19af71a95af
+      name: "REVISION TEST"
+      made: "2020-11-03"
+    - id: wrld_11dd716a-32f3-43fb-bc83-33eabeb9728e
+      name: "TESTCHANGES1"
+      made: "2020-10-19"
+    - id: wrld_af0e7762-7f2c-4034-bbf0-3b2f57e68080
+      name: "VIPER TEST"
+      note: "VIPERS"
+      made: "2020-10-10"
+    - id: wrld_4181bc6c-04c5-40dd-b6fe-829da3ecde4d
+      name: "TESTDRIFT92520"
+      made: "2020-09-26"
+    - id: wrld_c5e523e4-7c26-431b-b3e4-94e7b741af13
+      name: "82"
+      made: "2020-09-08"
+    - id: wrld_7dd75a81-119c-4ca7-accf-e388e489e93f
+      name: "1010"
+      note: "EARLY ADRIFT 3"
+      made: "2020-06-24"
+    - id: wrld_94cf2c2c-48d9-4358-8fd6-356424887a00
+      name: "NEWDRIFT"
+      note: "FIRST ADRIFT 3"
+      made: "2020-06-10"
+    - id: wrld_8d51e5eb-58d6-4da5-bcd5-e71d09b36590
+      name: "10110101010"
+      note: "MIDDLE ADRIFT TEST"
+      made: "2020-06-04"
