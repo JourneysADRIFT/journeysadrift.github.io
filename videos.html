@@ -1,0 +1,37 @@
+---
+layout: default
+title: "ADRIFT :: VIDEOS"
+description: "Videos of ADRIFT on YouTube."
+nav: videos
+badge: "VIDEOS"
+heading: "VIDEOS"
+sprite: eye
+reel: |
+  CASSIUS<span class="reel-sep">///</span>JESUS TRAVELS<span class="reel-sep">///</span>JANYAGALACTIC<span class="reel-sep">///</span>GLASSEYECANDY<span class="reel-sep">///</span>JOURNEYSADRIFT<span class="reel-sep">///</span>
+status_title: "C:\\SYS\\STATUS.SYS"
+status_rows: |
+  <tr><td>VIDEOS</td><td>5</td></tr>
+page_script: js/videos.js
+---
+<section class="win-panel panel-magenta">
+    <div class="win-bar">
+        <h2 class="win-bar-title">C:\ADRIFT\VIDEOS.DIR</h2>
+        <span class="win-controls"><img class="sprite sprite-sm" src="assets/sprites/eye.svg" width="16" height="16" alt=""> {{ site.data.videos | size }}</span>
+    </div>
+    <div class="win-body">
+        <ul class="video-grid">
+            {%- for v in site.data.videos %}
+            <li class="video-card">
+                <button type="button" class="video-facade" data-video="{{ v.id }}" aria-label="Play: {{ v.title | escape }}">
+                    <img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
+                    <span class="video-play" aria-hidden="true">&#9654;</span>
+                </button>
+                <div class="video-meta">
+                    <a class="video-title" href="https://www.youtube.com/watch?v={{ v.id }}" target="_blank" rel="noopener">{{ v.title }}</a>
+                    <span class="video-by">{{ v.by }}{% if v.date != "" %} &middot; {{ v.date }}{% endif %}</span>
+                </div>
+            </li>
+            {%- endfor %}
+        </ul>
+    </div>
+</section>
