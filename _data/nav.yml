@@ -6,6 +6,10 @@
   url: about.html
   label: ABOUT
   short: ABOUT
+- id: worlds
+  url: worlds.html
+  label: WORLDS
+  short: WORLDS
 - id: manifesto
   url: manifesto.html
   label: GUIDE

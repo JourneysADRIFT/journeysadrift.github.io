@@ -1,0 +1,46 @@
+---
+layout: default
+title: "ADRIFT :: WORLDS"
+description: "Every VRChat world uploaded by JourneysADRIFT."
+nav: worlds
+badge: "WORLDS"
+heading: "WORLDS"
+sprite: planet
+reel: |
+  ADRIFT<span class="reel-sep">///</span>ADRIFT 3.5<span class="reel-sep">///</span>MIDDLE ADRIFT<span class="reel-sep">///</span>ADRIFT ONE<span class="reel-sep">///</span>SINGULARITY<span class="reel-sep">///</span>SAMSARA<span class="reel-sep">///</span>11FOOT8 BRIDGE<span class="reel-sep">///</span>SKY POOL<span class="reel-sep">///</span>MICROCOSM<span class="reel-sep">///</span>NOSTALGIA<span class="reel-sep">///</span>ALONE<span class="reel-sep">///</span>STATION<span class="reel-sep">///</span>STARGATE COMMAND<span class="reel-sep">///</span>
+status_title: "C:\\SYS\\STATUS.SYS"
+status_rows: |
+  <tr><td>WORLDS</td><td>54</td></tr>
+  <tr><td>PUBLIC</td><td>1</td></tr>
+---
+<p class="world-legend">
+    <span class="tag"><span class="world-dot is-public"></span> PUBLIC</span>
+    <span class="tag"><span class="world-dot"></span> PRIVATE</span>
+    <span class="tag tag-yellow">MADE = UPLOADED</span>
+    <span class="tag tag-yellow">PUB = PUBLISHED</span>
+</p>
+{% for section in site.data.worlds %}
+<section class="win-panel {{ section.panel }}">
+    <div class="win-bar">
+        <h2 class="win-bar-title">{{ section.path }}</h2>
+        <span class="win-controls"><img class="sprite sprite-sm" src="assets/sprites/{{ section.sprite }}.svg" width="16" height="16" alt=""> {{ section.worlds | size }}</span>
+    </div>
+    <div class="win-body">
+        <h3 class="world-section-title">{{ section.title }}</h3>
+        <ul class="world-grid{% if section.key == 'a3' or section.key == 'rebuild' %} world-grid-compact{% endif %}">
+            {%- for w in section.worlds %}
+            <li><a class="world-btn world-{{ section.color }}{% if section.key == 'main' and forloop.first %} world-btn-top{% endif %}" href="https://vrchat.com/home/world/{{ w.id }}/info" target="_blank" rel="noopener">
+                <img class="sprite" src="assets/sprites/{{ w.sprite | default: section.sprite }}.svg" width="32" height="32" alt="">
+                <span class="world-text">
+                    <span class="world-name">{{ w.name }}{% if w.star %} <span class="world-star" title="Nice to visit">&#9733;</span>{% endif %}</span>
+                    {%- if w.note %}<span class="world-note">{{ w.note }}</span>{% endif %}
+                    <span class="world-date">MADE {{ w.made }}</span>
+                    {%- if w.pub %}<span class="world-date">PUB {{ w.pub }}</span>{% endif %}
+                </span>
+                <span class="world-dot{% if w.public %} is-public{% endif %}" title="{% if w.public %}Public{% else %}Private{% endif %}"></span>
+            </a></li>
+            {%- endfor %}
+        </ul>
+    </div>
+</section>
+{% endfor %}

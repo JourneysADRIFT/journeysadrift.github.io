@@ -690,7 +690,120 @@ header.site-header h1 .sprite-lg {
     gap: 10px;
 }
 
-.portal-card-icon .portal-card-title {
+.portal-card-icon /* Worlds page buttons */
+.world-legend {
+    margin: 0 0 12px;
+}
+
+.world-section-title {
+    margin: 0 0 10px;
+    color: var(--vga-white);
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+.world-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.world-grid-compact {
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+}
+
+.world-btn {
+    --world-color: var(--vga-bright-cyan);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    background-color: var(--vga-black);
+    border: 2px solid var(--world-color);
+    box-shadow: 3px 3px 0 var(--vga-dark-gray);
+    color: var(--vga-white);
+    text-decoration: none;
+}
+
+.world-btn:hover,
+.world-btn:focus-visible {
+    background-color: var(--world-color);
+    color: var(--vga-black);
+}
+
+.world-btn:active {
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--vga-dark-gray);
+}
+
+.world-yellow { --world-color: var(--vga-pure-yellow); }
+.world-magenta { --world-color: var(--vga-bright-magenta); }
+.world-green { --world-color: var(--vga-bright-green); }
+.world-cyan { --world-color: var(--vga-bright-cyan); }
+.world-gray { --world-color: var(--vga-gray); }
+
+.world-btn-top {
+    border-width: 3px;
+    box-shadow: 4px 4px 0 var(--vga-red);
+}
+
+.world-text {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    flex: 1;
+}
+
+.world-name {
+    color: var(--world-color);
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    overflow-wrap: anywhere;
+}
+
+.world-note {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.world-date {
+    color: var(--vga-gray);
+    font-size: 11px;
+}
+
+.world-btn:hover .world-name,
+.world-btn:hover .world-date,
+.world-btn:focus-visible .world-name,
+.world-btn:focus-visible .world-date {
+    color: var(--vga-black);
+}
+
+.world-star {
+    color: var(--vga-pure-yellow);
+}
+
+.world-dot {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    border: 2px solid var(--vga-gray);
+    background-color: transparent;
+    vertical-align: middle;
+}
+
+.world-dot.is-public {
+    border-color: var(--vga-bright-green);
+    background-color: var(--vga-bright-green);
+}
+
+.portal-card-title {
     margin-bottom: 0;
 }
 
