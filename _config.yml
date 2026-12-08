@@ -4,6 +4,6 @@
 title: ADRIFT
 description: ADRIFT, a VRChat world by JourneysADRIFT.
 url: https://journeysadrift.github.io
-asset_version: 8
+asset_version: 10
 exclude:
   - README.md

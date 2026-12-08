@@ -856,6 +856,45 @@ header.site-header h1 .sprite-lg {
     box-shadow: 3px 3px 0 var(--vga-black);
 }
 
+.video-wrap {
+    position: relative;
+}
+
+.video-wrap .video-frame {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    opacity: 0;
+}
+
+.video-wrap .video-frame.is-ready {
+    position: static;
+    opacity: 1;
+}
+
+.video-loading {
+    display: none;
+    position: absolute;
+    left: 50%;
+    bottom: 12px;
+    transform: translateX(-50%);
+    padding: 3px 10px;
+    background-color: var(--vga-black);
+    border: 2px solid var(--vga-pure-yellow);
+    color: var(--vga-pure-yellow);
+    font-weight: bold;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.video-facade.is-loading .video-loading {
+    display: block;
+}
+
+.video-facade.is-loading .video-play {
+    display: none;
+}
+
 .video-facade:hover .video-play,
 .video-facade:focus-visible .video-play {
     background-color: var(--vga-pure-yellow);
