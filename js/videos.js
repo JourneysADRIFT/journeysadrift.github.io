@@ -4,9 +4,12 @@
         btn.addEventListener("click", function () {
             var id = btn.getAttribute("data-video");
             var frame = document.createElement("iframe");
-            frame.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?autoplay=1";
+            // youtube.com (not youtube-nocookie) and an explicit referrer policy: some browsers and
+            // privacy blockers leave the player black otherwise (YouTube needs the page's origin).
+            frame.src = "https://www.youtube.com/embed/" + encodeURIComponent(id) + "?autoplay=1&rel=0&playsinline=1";
+            frame.referrerPolicy = "strict-origin-when-cross-origin";
             frame.title = btn.getAttribute("aria-label").replace(/^Play: /, "");
-            frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+            frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen";
             frame.allowFullscreen = true;
             frame.className = "video-frame";
             btn.replaceWith(frame);
