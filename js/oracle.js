@@ -9,14 +9,6 @@
     var corpusCntEl = document.getElementById("oracle-corpus-cnt");
     var activeCh = "all";
 
-    var TEMPLE_WORDS = [
-        "CHEESEBURGER", "STARGATE", "FRACTAL", "COSMIC", "PHOTON", "TEMPLE", "ORBIT",
-        "NEBULA", "VORTEX", "KERNEL", "AURORA", "SYNTH", "SIGNAL", "QUASAR", "ASTRAL",
-        "PIXEL", "HORIZON", "LASER", "PRISM", "ZERO-G", "DRIFT", "SKYBOX", "SHADER",
-        "BINARY", "COMET", "BEACON", "SANCTUARY", "ECHO", "ECLIPSE", "PORTAL", "LATTICE",
-        "RESONANCE", "GALAXY", "WAVEFORM", "CANINE", "MONOLITH", "STARLIGHT", "TERMINAL"
-    ];
-
     // Built-in fallback lines so the terminal works even offline / via file://
     var pools = {
         social: [
@@ -79,7 +71,7 @@
         var tierMap = { STRANGER: "stranger", ACQUAINTANCE: "acquaintance", FRIEND: "friend", BESTFRIEND: "best friend" };
         var tier = tierMap[tags.only] || "co-pilot";
         var toys = ["Glowing Orb", "Cosmic Tennis Ball", "Quantum Cube", "Gravity Sphere"];
-        var targets = ["the Stargate", "the Black Hole", "the Disco Ball", "the Pyramid"];
+        var targets = ["the Black Hole", "the Disco Ball", "the Pyramid"];
         var toy = toys[Math.floor(Math.random() * toys.length)];
         var target = targets[Math.floor(Math.random() * targets.length)];
         var players = String(4 + Math.floor(Math.random() * 19));
@@ -95,40 +87,23 @@
         return { channel: channel, tags: tags, text: text };
     }
 
-    function generateTempleWords() {
-        var picked = [];
-        for (var i = 0; i < 12; i++) {
-            picked.push(TEMPLE_WORDS[Math.floor(Math.random() * TEMPLE_WORDS.length)]);
-        }
-        return {
-            channel: "temple",
-            tags: { mood: "ORACLE", pose: "BROADCAST" },
-            text: picked.join(" ")
-        };
-    }
-
     function renderTransmission() {
         var ch = activeCh;
         if (ch === "all") {
-            var keys = ["social", "laser", "toys", "wander", "temple"];
+            var keys = ["social", "laser", "toys", "wander"];
             ch = keys[Math.floor(Math.random() * keys.length)];
         }
 
         var result;
-        if (ch === "temple") {
-            result = generateTempleWords();
-        } else {
-            var arr = pools[ch] || pools.social;
-            var raw = arr[Math.floor(Math.random() * arr.length)];
-            result = parseUtterance(raw, ch);
-        }
+        var arr = pools[ch] || pools.social;
+        var raw = arr[Math.floor(Math.random() * arr.length)];
+        result = parseUtterance(raw, ch);
 
         var chLabels = {
-            social: "SOCIAL & TIERS",
-            laser: "RED DOT OPS",
-            toys: "FETCH PROTOCOL",
-            wander: "VOID MONOLOGUE",
-            temple: "TEMPLE WORDS"
+            social: "SOCIAL",
+            laser: "LASER",
+            toys: "TOYS",
+            wander: "WANDER"
         };
 
         metaEl.textContent = "";
@@ -139,7 +114,7 @@
             metaEl.appendChild(sp);
         }
 
-        addChip("CHANNEL: " + (chLabels[result.channel] || result.channel.toUpperCase()), "tag-green");
+        addChip((chLabels[result.channel] || result.channel.toUpperCase()), "tag-green");
         if (result.tags.only) addChip("TIER: " + result.tags.only, "tag-yellow");
         if (result.tags.mood) addChip("MOOD: " + result.tags.mood, "");
         if (result.tags.pose) addChip("POSE: " + result.tags.pose, "tag-magenta");
@@ -172,18 +147,11 @@
     triggerBtn.addEventListener("click", renderTransmission);
     clearBtn.addEventListener("click", function () {
         logEl.textContent = "";
-        var entry = document.createElement("div");
-        entry.className = "oracle-log-entry";
-        var s = document.createElement("strong");
-        s.textContent = "[CLEARED] ";
-        entry.appendChild(s);
-        entry.appendChild(document.createTextNode("Signal buffer purged."));
-        logEl.appendChild(entry);
     });
 
     updateCorpusCount();
 
-    // Quietly load the full live NeuralDog corpus when served over HTTP(S)
+    // Load the full dog line files when served over HTTP(S)
     if (window.fetch && window.location.protocol !== "file:") {
         var sources = [
             { key: "social", url: "adrift/agent/AgentUtterances.txt" },

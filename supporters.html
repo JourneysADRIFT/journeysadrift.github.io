@@ -1,57 +1,44 @@
 ---
 layout: default
-title: "ADRIFT :: SUPPORTERS WALL // THE DIGITAL TEMPLE"
-description: "The ADRIFT supporters wall, plus ways to support the world through Patreon, PayPal and the in-world shop."
+title: "ADRIFT :: SUPPORTERS"
+description: "ADRIFT supporters, and how to support the world."
 nav: supporters
-badge: "SUPPORTERS"
-heading: "SUPPORTERS WALL"
-subtitle: "=== ADRIFT_OS v420.69 // HALL OF AWOKEN MINDS ==="
+badge: "THANK YOU"
+heading: "SUPPORTERS"
+sprite: heart
 reel: |
-  [HALL OF AWOKEN MINDS]<span class="reel-sep">///</span>
-  THANK YOU TO EVERY SUPPORTER FOLLOWING THE JOURNEY OF ADRIFT<span class="reel-sep">///</span>
-  PATREON.COM/JOURNEYSADRIFT<span class="reel-sep">///</span>
-  YOU ARE ALL AWESOME<span class="reel-sep">///</span>
-comet: |
-  *** HALL OF AWOKEN MINDS ***<span class="reel-sep">::</span>
-  PATREON &amp; VRCHAT COMMUNITY SUPPORTERS<span class="reel-sep">::</span>
-  POWERING THE ADRIFT COMPANION NODE<span class="reel-sep">::</span>
+  PU4PLEKNIGHT<span class="reel-sep">///</span>
+  TIZBIT<span class="reel-sep">///</span>
+  KAZZYPOOF<span class="reel-sep">///</span>
+  SECRETAGENTZERO<span class="reel-sep">///</span>
 status_title: "C:\\SYS\\STATUS.SYS"
 status_rows: |
   <tr><td>PATRONS</td><td id="supporter-count">4</td></tr>
-  <tr><td>WALL</td><td>LIVE SYNC</td></tr>
-footer_tagline: "*** THANK YOU FOR SUPPORTING ADRIFT ***"
 page_script: js/supporters.js
 ---
 <section class="win-panel panel-magenta">
     <div class="win-bar">
-        <h2 class="win-bar-title">C:\ADRIFT\PATRONS.LST // CURRENT SUPPORTERS</h2>
+        <h2 class="win-bar-title">C:\ADRIFT\PATRONS.LST</h2>
         <span class="win-controls">[_] [&#9633;] [X]</span>
     </div>
     <div class="win-body">
-        <p>
-            Huge thank you to everyone who has supported <strong>ADRIFT</strong> over the years.
-            Every subscriber listed below is also honored in-world on the ADRIFT Patreon Wall.
-        </p>
+        <p>Thanks to everyone who has followed the journey of ADRIFT over the years. You're all awesome.</p>
         <div class="supporter-grid" id="supporter-grid">
             <div class="supporter-card">
-                <div class="supporter-star">&#9733; &#9733; &#9733;</div>
+                <img class="sprite" src="assets/sprites/star.svg" width="32" height="32" alt="">
                 <div class="supporter-name">Pu4pleKnight</div>
-                <div class="supporter-role">AWOKEN MIND</div>
             </div>
             <div class="supporter-card">
-                <div class="supporter-star">&#9733; &#9733; &#9733;</div>
+                <img class="sprite" src="assets/sprites/star.svg" width="32" height="32" alt="">
                 <div class="supporter-name">Tizbit</div>
-                <div class="supporter-role">AWOKEN MIND</div>
             </div>
             <div class="supporter-card">
-                <div class="supporter-star">&#9733; &#9733; &#9733;</div>
+                <img class="sprite" src="assets/sprites/star.svg" width="32" height="32" alt="">
                 <div class="supporter-name">KazzyPoof</div>
-                <div class="supporter-role">AWOKEN MIND</div>
             </div>
             <div class="supporter-card">
-                <div class="supporter-star">&#9733; &#9733; &#9733;</div>
+                <img class="sprite" src="assets/sprites/star.svg" width="32" height="32" alt="">
                 <div class="supporter-name">SecretAgentZero</div>
-                <div class="supporter-role">AWOKEN MIND</div>
             </div>
         </div>
     </div>
@@ -59,26 +46,14 @@ page_script: js/supporters.js
 
 <section class="win-panel panel-yellow">
     <div class="win-bar">
-        <h2 class="win-bar-title">C:\ADRIFT\SUPPORT.INF // WAYS TO SUPPORT</h2>
-        <span class="win-controls">OPTIONAL</span>
+        <h2 class="win-bar-title">C:\ADRIFT\SUPPORT.INF</h2>
+        <span class="win-controls"><img class="sprite sprite-sm" src="assets/sprites/coin.svg" width="16" height="16" alt=""></span>
     </div>
     <div class="win-body">
         <div class="portal-grid">
-            <div class="sector-card">
-                <div class="sector-code">EXTERNAL</div>
-                <div class="sector-name">Patreon</div>
-                <div class="sector-desc">Support ongoing world updates, shader experiments, and NeuralDog development at <a href="https://www.patreon.com/JOURNEYSADRIFT" target="_blank" rel="noopener">patreon.com/JOURNEYSADRIFT</a>.</div>
-            </div>
-            <div class="sector-card">
-                <div class="sector-code">DIRECT TIP</div>
-                <div class="sector-name">PayPal</div>
-                <div class="sector-desc">Send a direct tip to support ADRIFT at <a href="https://www.paypal.me/adriftmerc" target="_blank" rel="noopener">paypal.me/adriftmerc</a>.</div>
-            </div>
-            <div class="sector-card">
-                <div class="sector-code">IN-WORLD SHOP</div>
-                <div class="sector-name">Premium Sub (Tier 2)</div>
-                <div class="sector-desc">Extra support tier available directly through the ADRIFT World Menu Shop.</div>
-            </div>
+            <a class="portal-card portal-card-icon" href="{{ site.data.links.patreon }}" target="_blank" rel="noopener"><img class="sprite" src="assets/sprites/heart.svg" width="32" height="32" alt=""><span class="portal-card-title">PATREON</span></a>
+            <a class="portal-card portal-card-icon" href="{{ site.data.links.paypal }}" target="_blank" rel="noopener"><img class="sprite" src="assets/sprites/coin.svg" width="32" height="32" alt=""><span class="portal-card-title">PAYPAL</span></a>
+            <div class="portal-card portal-card-icon"><img class="sprite" src="assets/sprites/monitor.svg" width="32" height="32" alt=""><span class="portal-card-title">IN-WORLD SHOP: PREMIUM SUB</span></div>
         </div>
     </div>
 </section>

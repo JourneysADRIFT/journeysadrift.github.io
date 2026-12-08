@@ -1,0 +1,2 @@
+# Pixel sprites in assets/sprites/. "strip" scrolls under the top ticker on every page.
+strip: [dog, burger, gate, planet, monitor, star, island, floppy, note, key, heart, eye]
