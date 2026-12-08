@@ -25,6 +25,7 @@ page_script: js/videos.js
                 <button type="button" class="video-facade" data-video="{{ v.id }}" aria-label="Play: {{ v.title | escape }}">
                     <img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360">
                     <span class="video-play" aria-hidden="true">&#9654;</span>
+                    <span class="video-loading" aria-hidden="true">LOADING<span class="cursor-blink"></span></span>
                 </button>
                 <div class="video-meta">
                     <a class="video-title" href="https://www.youtube.com/watch?v={{ v.id }}" target="_blank" rel="noopener">{{ v.title }}</a>
