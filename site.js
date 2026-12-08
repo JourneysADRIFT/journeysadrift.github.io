@@ -53,7 +53,12 @@
 
     initNewsReels();
     var reelResizeTimer = null;
+    var lastReelWidth = window.innerWidth;
     window.addEventListener("resize", function () {
+        // Mobile browsers fire resize when the URL bar shows/hides while scrolling;
+        // only rebuild (and restart) the reels when the width actually changes.
+        if (window.innerWidth === lastReelWidth) return;
+        lastReelWidth = window.innerWidth;
         clearTimeout(reelResizeTimer);
         reelResizeTimer = setTimeout(initNewsReels, 180);
     });
@@ -97,30 +102,4 @@
         tick();
         setInterval(tick, 1000);
     }
-
-    // 4. Keyboard hotkeys for C:\SYS\MENU.EXE when not typing in an input
-    var hotkeys = {
-        h: "index.html",
-        a: "about.html",
-        m: "manifesto.html",
-        g: "oracle.html",
-        c: "credits.html",
-        p: "supporters.html",
-        w: "wallpapers.html"
-    };
-
-    document.addEventListener("keydown", function (ev) {
-        if (ev.ctrlKey || ev.altKey || ev.metaKey) return;
-        var tag = (ev.target && ev.target.tagName) ? ev.target.tagName.toLowerCase() : "";
-        if (tag === "input" || tag === "textarea" || tag === "select" || (ev.target && ev.target.isContentEditable)) {
-            return;
-        }
-        var dest = hotkeys[(ev.key || "").toLowerCase()];
-        if (dest) {
-            var cur = window.location.pathname.split("/").pop() || "index.html";
-            if (cur !== dest) {
-                window.location.href = dest;
-            }
-        }
-    });
 })();

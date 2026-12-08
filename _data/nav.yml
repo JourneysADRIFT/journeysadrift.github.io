@@ -1,0 +1,28 @@
+- id: index
+  url: index.html
+  label: HOME / TEMPLE
+  short: HOME
+- id: about
+  url: about.html
+  label: ABOUT ADRIFT
+  short: ABOUT
+- id: manifesto
+  url: manifesto.html
+  label: MANIFESTO &amp; GUIDE
+  short: MANIFESTO
+- id: oracle
+  url: oracle.html
+  label: HOLY ORACLE
+  short: ORACLE
+- id: credits
+  url: credits.html
+  label: WORLD CREDITS
+  short: CREDITS
+- id: supporters
+  url: supporters.html
+  label: SUPPORTERS
+  short: SUPPORTERS
+- id: wallpapers
+  url: wallpapers.html
+  label: WALLPAPERS
+  short: WALLPAPERS

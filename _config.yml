@@ -1,0 +1,9 @@
+# Jekyll settings for GitHub Pages.
+# Shared page chrome lives in _layouts/default.html; menu items in _data/nav.yml;
+# social/support links in _data/links.yml.
+title: ADRIFT
+description: Companion site for ADRIFT, a psychedelic retro VRChat world.
+url: https://journeysadrift.github.io
+asset_version: 5
+exclude:
+  - README.md
