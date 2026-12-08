@@ -288,6 +288,24 @@ header.site-header h1 {
     color: var(--vga-black);
 }
 
+.sidebar a.dos-btn-green {
+    color: var(--vga-black);
+}
+
+.sidebar a.dos-btn-magenta {
+    color: var(--vga-white);
+}
+
+.sidebar a.dos-btn-green:hover {
+    background-color: var(--vga-bright-green);
+    color: var(--vga-black);
+}
+
+.sidebar a.dos-btn-magenta:hover {
+    background-color: var(--vga-bright-magenta);
+    color: var(--vga-black);
+}
+
 .sidebar a.active-link {
     background-color: var(--vga-blue);
     color: var(--vga-white);
@@ -338,6 +356,7 @@ header.site-header h1 {
 
 .stats-table td:last-child {
     text-align: right;
+    white-space: nowrap;
     color: var(--vga-bright-green);
     font-weight: bold;
 }
@@ -530,7 +549,14 @@ header.site-header h1 {
 }
 
 .dos-input::placeholder {
-    color: var(--vga-dark-gray);
+    color: var(--vga-gray);
+    opacity: 0.75;
+}
+
+.dos-input:focus {
+    outline: none;
+    border-color: var(--vga-pure-yellow);
+    box-shadow: 0 0 0 1px var(--vga-pure-yellow);
 }
 
 .tag {
@@ -967,6 +993,51 @@ header.site-header h1 {
 }
 
 /* Utilities */
+.skip-link {
+    position: absolute;
+    left: 8px;
+    top: -60px;
+    z-index: 10000;
+    background-color: var(--vga-pure-yellow);
+    color: var(--vga-black);
+    font-weight: bold;
+    padding: 6px 10px;
+    border: 2px solid var(--vga-black);
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    top: 8px;
+}
+
+.main-content:focus {
+    outline: none;
+}
+
+/* Keyboard focus: same yellow highlight language as hover, plus a visible ring */
+a:focus-visible,
+button:focus-visible,
+.portal-card:focus-visible,
+.wallpaper-card:focus-visible {
+    outline: 2px solid var(--vga-pure-yellow);
+    outline-offset: 2px;
+}
+
+.sidebar a:focus-visible,
+.dos-btn:focus-visible {
+    background-color: var(--vga-pure-yellow);
+    color: var(--vga-black);
+}
+
+.portal-card:focus-visible,
+.wallpaper-card:focus-visible {
+    border-color: var(--vga-pure-yellow);
+}
+
+body.lightbox-open {
+    overflow: hidden;
+}
+
 .hidden-row {
     display: none !important;
 }
@@ -1047,5 +1118,26 @@ footer.site-footer p {
     header.site-header h1 {
         font-size: 22px;
         letter-spacing: 2px;
+    }
+}
+
+/* ============================================================================
+   REDUCED MOTION: freeze tickers, blinkers and smooth scrolling
+   ============================================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    .reel-track,
+    .blink-text,
+    .cursor-blink,
+    .reel-badge .live-dot {
+        animation: none !important;
+    }
+    .reel-viewport,
+    .comet-reel {
+        overflow-x: auto;
+        scrollbar-width: none;
     }
 }

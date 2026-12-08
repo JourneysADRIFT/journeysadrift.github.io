@@ -53,7 +53,12 @@
 
     initNewsReels();
     var reelResizeTimer = null;
+    var lastReelWidth = window.innerWidth;
     window.addEventListener("resize", function () {
+        // Mobile browsers fire resize when the URL bar shows/hides while scrolling;
+        // only rebuild (and restart) the reels when the width actually changes.
+        if (window.innerWidth === lastReelWidth) return;
+        lastReelWidth = window.innerWidth;
         clearTimeout(reelResizeTimer);
         reelResizeTimer = setTimeout(initNewsReels, 180);
     });
@@ -110,7 +115,8 @@
     };
 
     document.addEventListener("keydown", function (ev) {
-        if (ev.ctrlKey || ev.altKey || ev.metaKey) return;
+        if (ev.ctrlKey || ev.altKey || ev.metaKey || ev.repeat || ev.defaultPrevented) return;
+        if (document.body.classList.contains("lightbox-open")) return;
         var tag = (ev.target && ev.target.tagName) ? ev.target.tagName.toLowerCase() : "";
         if (tag === "input" || tag === "textarea" || tag === "select" || (ev.target && ev.target.isContentEditable)) {
             return;
