@@ -17,7 +17,7 @@
     <meta property="og:image" content="{{ site.url }}/assets/share-card.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="ADRIFT: a psychedelic retro VRChat world">
+    <meta property="og:image:alt" content="ADRIFT, a VRChat world">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles.css?v={{ site.asset_version }}">
@@ -30,7 +30,9 @@
         <div class="reel-badge"><span class="live-dot"></span>{{ page.badge }}</div>
         <div class="reel-viewport">
             <div class="reel-track">
-                <span class="reel-copy">{{ page.reel }}</span>
+                <span class="reel-copy">
+                    {%- if page.reel_list %}{% for item in site.data[page.reel_list] %}{{ item | upcase }}<span class="reel-sep">///</span>{% endfor %}{% else %}{{ page.reel }}{% endif -%}
+                </span>
             </div>
         </div>
     </div>
@@ -38,12 +40,13 @@
     <header class="site-header">
         <div class="comet-reel" aria-hidden="true">
             <div class="reel-track">
-                <span class="reel-copy">{{ page.comet }}</span>
+                <span class="reel-copy">
+                    {%- for s in site.data.sprites.strip %}<img class="sprite sprite-sm" src="assets/sprites/{{ s }}.svg" width="16" height="16" alt=""><span class="reel-sep">&middot;</span>{% endfor -%}
+                </span>
             </div>
         </div>
         <div class="header-inner">
-            <h1>{{ page.heading }}</h1>
-            <div class="subtitle">{{ page.subtitle }}</div>
+            <h1>{% if page.sprite %}<img class="sprite sprite-lg" src="assets/sprites/{{ page.sprite }}.svg" width="40" height="40" alt=""> {% endif %}{{ page.heading }}</h1>
         </div>
     </header>
 
@@ -68,8 +71,8 @@
             </div>
 
             <div class="portal-box">
+                <p><img class="sprite" src="assets/sprites/coin.svg" width="32" height="32" alt=""></p>
                 <p><strong>SUPPORT ADRIFT</strong></p>
-                <p>Help keep the cosmos drifting.</p>
                 <div class="link-stack">
                     <a class="dos-btn dos-btn-magenta" href="{{ site.data.links.patreon }}" target="_blank" rel="noopener">[VISIT PATREON]</a>
                     <a class="dos-btn dos-btn-green" href="{{ site.data.links.paypal }}" target="_blank" rel="noopener">[PAYPAL TIP]</a>
@@ -98,7 +101,6 @@
     </div>
 
     <footer class="site-footer">
-        <p><span class="blink-text">{{ page.footer_tagline }}</span></p>
         <p class="footer-nav">
             {%- for item in site.data.nav %}
             <a href="{{ item.url }}">[{{ item.short }}]</a>
@@ -109,7 +111,6 @@
             <a href="{{ site.data.links.youtube }}" target="_blank" rel="noopener">[YOUTUBE]</a>
             <a href="{{ site.data.links.patreon }}" target="_blank" rel="noopener">[PATREON]</a>
         </p>
-        <p>NODE ID: <span class="counter">00042069</span></p>
     </footer>
 
     <script src="site.js?v={{ site.asset_version }}"></script>

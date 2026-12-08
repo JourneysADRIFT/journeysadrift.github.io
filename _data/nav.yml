@@ -1,22 +1,22 @@
 - id: index
   url: index.html
-  label: HOME / TEMPLE
+  label: HOME
   short: HOME
 - id: about
   url: about.html
-  label: ABOUT ADRIFT
+  label: ABOUT
   short: ABOUT
 - id: manifesto
   url: manifesto.html
-  label: MANIFESTO &amp; GUIDE
-  short: MANIFESTO
+  label: GUIDE
+  short: GUIDE
 - id: oracle
   url: oracle.html
-  label: HOLY ORACLE
-  short: ORACLE
+  label: AI DOG
+  short: AI DOG
 - id: credits
   url: credits.html
-  label: WORLD CREDITS
+  label: CREDITS
   short: CREDITS
 - id: supporters
   url: supporters.html

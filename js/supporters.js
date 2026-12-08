@@ -20,18 +20,17 @@
             subs.forEach(function (name) {
                 var card = document.createElement("div");
                 card.className = "supporter-card";
-                var star = document.createElement("div");
-                star.className = "supporter-star";
-                star.textContent = "\u2605 \u2605 \u2605";
+                var star = document.createElement("img");
+                star.className = "sprite";
+                star.src = "assets/sprites/star.svg";
+                star.width = 32;
+                star.height = 32;
+                star.alt = "";
                 var nm = document.createElement("div");
                 nm.className = "supporter-name";
                 nm.textContent = name;
-                var role = document.createElement("div");
-                role.className = "supporter-role";
-                role.textContent = "AWOKEN MIND";
                 card.appendChild(star);
                 card.appendChild(nm);
-                card.appendChild(role);
                 grid.appendChild(card);
             });
             if (cnt) cnt.textContent = String(subs.length);

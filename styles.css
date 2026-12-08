@@ -217,13 +217,6 @@ header.site-header h1 {
     text-transform: uppercase;
 }
 
-.subtitle {
-    color: var(--vga-pure-yellow);
-    font-weight: bold;
-    font-size: 13px;
-    letter-spacing: 1px;
-}
-
 /* ============================================================================
    MAIN FRAME & SIDEBAR
    ============================================================================ */
@@ -329,16 +322,6 @@ header.site-header h1 {
 .portal-box p {
     margin: 5px 0;
     font-size: 12px;
-}
-
-.stargate-emblem {
-    width: 96px;
-    height: 96px;
-    margin: 6px auto;
-    display: block;
-    border: 2px solid var(--vga-pure-yellow);
-    background-color: #000033;
-    padding: 4px;
 }
 
 .stats-table {
@@ -459,10 +442,6 @@ header.site-header h1 {
 }
 
 .win-body > p,
-.win-body .retro-list {
-    max-width: 82ch;
-}
-
 .win-body p:first-child {
     margin-top: 0;
 }
@@ -666,6 +645,98 @@ header.site-header h1 {
     color: var(--vga-white);
 }
 
+/* Pixel sprites (assets/sprites/*.svg, 16x16 art scaled in whole steps) */
+.sprite {
+    width: 32px;
+    height: 32px;
+    image-rendering: pixelated;
+    vertical-align: middle;
+    flex-shrink: 0;
+}
+
+.sprite-sm { width: 16px; height: 16px; }
+.sprite-lg { width: 40px; height: 40px; }
+
+header.site-header h1 .sprite-lg {
+    margin-top: -6px;
+}
+
+.comet-reel .sprite-sm {
+    display: inline-block;
+}
+
+.hero {
+    text-align: center;
+}
+
+.sprite-parade {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 6px 0 12px;
+}
+
+.hero-line {
+    margin: 0;
+    color: var(--vga-pure-yellow);
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.portal-card-icon {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.portal-card-icon .portal-card-title {
+    margin-bottom: 0;
+}
+
+.area-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.area-card {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--vga-black);
+    border: 1px solid var(--vga-bright-blue);
+    padding: 8px 10px;
+}
+
+.area-card:hover {
+    border-color: var(--vga-bright-cyan);
+}
+
+.area-name {
+    color: var(--vga-pure-yellow);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.tag-cloud {
+    margin: 0 0 12px;
+    line-height: 2;
+}
+
+.tag-cloud .tag {
+    font-size: 13px;
+    padding: 2px 7px;
+}
+
+.supporter-card .sprite {
+    display: block;
+    margin: 0 auto 6px;
+}
+
 .portal-card-title {
     color: var(--vga-pure-yellow);
     font-weight: bold;
@@ -677,45 +748,10 @@ header.site-header h1 {
     color: var(--vga-bright-green);
 }
 
-.portal-card-desc {
-    color: var(--vga-gray);
-    font-size: 12px;
-    line-height: 1.45;
-}
-
-.sector-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-    gap: 8px;
-}
-
-.sector-card {
-    background-color: var(--vga-black);
-    border: 1px solid var(--vga-bright-blue);
-    padding: 8px 10px;
-}
-
-.sector-card:hover {
-    border-color: var(--vga-bright-cyan);
-}
-
 .sector-code {
     color: var(--vga-bright-cyan);
     font-size: 11px;
     font-weight: bold;
-}
-
-.sector-name {
-    color: var(--vga-pure-yellow);
-    font-weight: bold;
-    font-size: 14px;
-    margin: 2px 0;
-}
-
-.sector-desc {
-    color: var(--vga-gray);
-    font-size: 12px;
-    line-height: 1.45;
 }
 
 /* Filter bar & Credits sections */
@@ -926,12 +962,6 @@ header.site-header h1 {
     background-color: #16001c;
 }
 
-.supporter-star {
-    color: var(--vga-bright-cyan);
-    font-size: 16px;
-    margin-bottom: 4px;
-}
-
 .supporter-name {
     color: var(--vga-pure-yellow);
     font-weight: bold;
@@ -939,42 +969,7 @@ header.site-header h1 {
     letter-spacing: 0.5px;
 }
 
-.supporter-role {
-    color: var(--vga-bright-green);
-    font-size: 11px;
-    margin-top: 3px;
-}
-
 /* Manifesto & Spec Lists */
-.retro-list {
-    margin: 6px 0;
-    padding-left: 0;
-    list-style: none;
-}
-
-.retro-list li {
-    position: relative;
-    margin-bottom: 9px;
-    padding-left: 1.6em;
-    color: var(--vga-white);
-}
-
-.retro-list li:last-child {
-    margin-bottom: 0;
-}
-
-.retro-list li::before {
-    content: "\00BB";
-    position: absolute;
-    left: 0.3em;
-    color: var(--vga-bright-cyan);
-    font-weight: bold;
-}
-
-.retro-list strong {
-    color: var(--vga-pure-yellow);
-}
-
 .callout-box {
     background-color: var(--vga-black);
     border: 1px dashed var(--vga-pure-yellow);
@@ -1088,10 +1083,6 @@ header.site-header h1 {
 .text-green { color: var(--vga-bright-green); }
 .text-cyan { color: var(--vga-bright-cyan); }
 .text-magenta { color: var(--vga-bright-magenta); }
-
-.box-status {
-    margin-top: 8px;
-}
 
 .lead {
     margin: 0 0 12px;
@@ -1254,15 +1245,6 @@ footer.site-footer p {
 
 .footer-nav a {
     margin: 0 5px;
-}
-
-.counter {
-    background-color: var(--vga-black);
-    color: var(--vga-bright-red);
-    padding: 2px 7px;
-    border: 1px solid var(--vga-white);
-    font-weight: bold;
-    letter-spacing: 1px;
 }
 
 /* ============================================================================

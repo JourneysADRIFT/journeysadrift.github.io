@@ -1,74 +1,57 @@
 ---
 layout: default
-title: "ADRIFT :: THE HOLY ORACLE // NEURALDOG TERMINAL"
-description: "Talk to the NeuralDog. Receive live transmissions from the ADRIFT Holy Oracle terminal."
+title: "ADRIFT :: AI DOG"
+description: "Lines from the ADRIFT AI dog."
 nav: oracle
-badge: "ORACLE"
-heading: "THE HOLY ORACLE"
-subtitle: "=== ADRIFT_OS v420.69 // NEURALDOG &amp; COSMIC SIGNAL RECEIVER ==="
+badge: "AI DOG"
+heading: "AI DOG"
+sprite: dog
 reel: |
-  [NEURALDOG UPLINK ACTIVE]<span class="reel-sep">///</span>
-  SNIFF TEST CALIBRATED<span class="reel-sep">///</span>
-  WARNING: THE RED DOT IS AVOIDING DIRECT CONFRONTATION<span class="reel-sep">///</span>
-  ZERO-G ZOOMIES READY<span class="reel-sep">///</span>
-  ALL TRANSMISSIONS MONITORED BY SQUIRRELS ON THE VRCHAT SERVERS<span class="reel-sep">///</span>
-comet: |
-  *** THE HOLY ORACLE &amp; NEURALDOG TERMINAL ***<span class="reel-sep">::</span>
-  OPEN YOUR MINDS TO THE TRANSMISSION<span class="reel-sep">::</span>
-  TALK TO THE SIMULATION<span class="reel-sep">::</span>
-sidebar_box: |
-  <div class="portal-box">
-                  <p><strong>NEURALDOG STATUS</strong></p>
-                  <p class="text-green">VOICE: KOKORO-82M</p>
-                  <p class="text-cyan">RIG: DEEPPHASE</p>
-                  <p class="box-status">SIGNAL: <span class="blink-text">LOCKED</span></p>
-              </div>
+  THE DOT IS NOT FOOD, BUT I RESPECT ITS AUTHORITY.<span class="reel-sep">///</span>
+  ZERO-G ZOOMIES ACTIVATED!<span class="reel-sep">///</span>
+  SQUIRRELS SECRETLY CONTROL THE VRCHAT SERVERS.<span class="reel-sep">///</span>
 status_title: "C:\\SYS\\STATUS.SYS"
 status_rows: |
-  <tr><td>CHANNELS</td><td>5 ACTIVE</td></tr>
-  <tr><td>CORPUS</td><td id="oracle-corpus-cnt">LOADING...</td></tr>
-footer_tagline: "*** ADRIFT_OS // HOLY ORACLE NODE ***"
+  <tr><td>LINES</td><td id="oracle-corpus-cnt">LOADING...</td></tr>
 page_script: js/oracle.js
 ---
 <section class="win-panel panel-green">
     <div class="win-bar">
-        <h2 class="win-bar-title">C:\TEMPLE\ORACLE.EXE // LIVE NEURALDOG RECEIVER</h2>
+        <h2 class="win-bar-title">C:\ADRIFT\DOG.EXE</h2>
         <span class="win-controls">[_] [&#9633;] [X]</span>
     </div>
     <div class="win-body">
         <div class="filter-row">
-            <span class="filter-prompt">CALLSIGN&gt;</span>
-            <input type="text" id="oracle-user" class="dos-input" value="Traveler" maxlength="24" placeholder="Enter your handle..." autocomplete="off">
-            <button type="button" class="dos-btn dos-btn-green" id="oracle-trigger">[RECEIVE TRANSMISSION]</button>
+            <span class="filter-prompt">NAME&gt;</span>
+            <input type="text" id="oracle-user" aria-label="Your name" class="dos-input" value="Traveler" maxlength="24" placeholder="Your name" autocomplete="off">
+            <button type="button" class="dos-btn dos-btn-green" id="oracle-trigger">[SPEAK]</button>
         </div>
 
         <div class="filter-tabs filter-tabs-spaced" id="oracle-channels">
-            <button type="button" class="dos-btn active" data-ch="all">[ALL CHANNELS]</button>
-            <button type="button" class="dos-btn" data-ch="social">[SOCIAL &amp; TIERS]</button>
-            <button type="button" class="dos-btn" data-ch="laser">[RED DOT OPS]</button>
-            <button type="button" class="dos-btn" data-ch="toys">[FETCH PROTOCOL]</button>
-            <button type="button" class="dos-btn" data-ch="wander">[VOID MONOLOGUE]</button>
-            <button type="button" class="dos-btn" data-ch="temple">[TEMPLE WORDS]</button>
+            <button type="button" class="dos-btn active" data-ch="all">[ALL]</button>
+            <button type="button" class="dos-btn" data-ch="social">[SOCIAL]</button>
+            <button type="button" class="dos-btn" data-ch="laser">[LASER]</button>
+            <button type="button" class="dos-btn" data-ch="toys">[TOYS]</button>
+            <button type="button" class="dos-btn" data-ch="wander">[WANDER]</button>
         </div>
 
         <div class="oracle-screen" aria-live="polite">
             <div class="oracle-meta" id="oracle-meta">
-                <span class="tag tag-green">CHANNEL: STANDBY</span>
-                <span class="tag">MOOD: READY</span>
+                <img class="sprite" src="assets/sprites/dog.svg" width="32" height="32" alt="">
             </div>
-            <div id="oracle-output">Press [RECEIVE TRANSMISSION] to tune into ADRIFT's NeuralDog &amp; Temple Oracle...<span class="cursor-blink"></span></div>
+            <div id="oracle-output">Press [SPEAK].<span class="cursor-blink"></span></div>
         </div>
     </div>
 </section>
 
 <section class="win-panel">
     <div class="win-bar">
-        <h2 class="win-bar-title">C:\TEMPLE\SIGNAL.LOG // RECENT TRANSMISSIONS</h2>
+        <h2 class="win-bar-title">C:\ADRIFT\DOG.LOG</h2>
         <span class="win-controls"><button type="button" class="dos-btn dos-btn-small" id="clear-log-btn">[CLEAR]</button></span>
     </div>
     <div class="win-body">
         <div class="oracle-log" id="oracle-log">
-            <div class="oracle-log-entry"><strong>[BOOT]</strong> Receiver initialized. Awaiting operator query...</div>
+            
         </div>
     </div>
 </section>
